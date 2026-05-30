@@ -1,6 +1,6 @@
 # p-agent for Mistral
 
-By **jaewondeveloper**
+By **jaewondeveloper** 
 
 Mistral AI 기반 로컬 파일 에이전트 CLI입니다. Gemini CLI처럼 CMD에서 바로 실행하고, 터미널 UI로 API 키를 입력합니다.
 
