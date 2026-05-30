@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "p-agent-for-mistral"
+version = "0.1.0"
+description = "p-agent for Mistral - CLI agent that reads and modifies local files via Mistral AI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "jaewondeveloper" }]
+keywords = ["mistral", "agent", "cli", "ai", "p-agent"]
+dependencies = [
+    "mistralai>=1.5.0",
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+p-agent-mistralcli = "p_agent.cli:app"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/p_agent"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/p_agent", "README.md", "tests"]
